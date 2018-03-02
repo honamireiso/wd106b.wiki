@@ -1,6 +1,6 @@
-#HTML
+# HTML
 
-##Basic
+## Basic
 
 ```
 <!DOCTYPE html>
